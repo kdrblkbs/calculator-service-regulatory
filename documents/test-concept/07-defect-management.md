@@ -51,3 +51,4 @@ For release 1.0.0 there are no open defects. Known limitations (not defects):
 - Results are IEEE 754 double-precision floating-point numbers, e.g. `0.1 + 0.2` returns
   `0.30000000000000004`. This is documented behaviour; clients needing decimal precision must not use the service.
 - The API has no authentication (see OC-CALC-001, chapter 09).
+- API authentication is not implemented (see OC-CALC-001, chapter 09).

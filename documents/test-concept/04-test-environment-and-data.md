@@ -35,3 +35,7 @@ no external services.
 All test data is synthetic and defined inline in the test tables (numbers such as `10`, `2`, `0.5`,
 `math.MaxFloat64`, `NaN`). No production data is used. The service processes no personal data, so there are
 no data protection constraints for testing.
+
+## Data Protection
+
+The service does not process any personal data, so there are no data protection constraints for testing.

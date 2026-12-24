@@ -36,6 +36,7 @@ What to document:
 | Performance / load (service level: p95 < 100 ms) | Not tested for release 1.0.0: expected load is low (< 50 requests/s) and the service does no I/O. Accepted risk; a load test is planned before any increase of expected load. |
 | Container image in CI | The image build is not part of CI. It is verified manually for this release (build and smoke test of `/healthz` and `/api/v1/calculate`, 2026-09-25). Adding it to CI is planned. |
 | Reverse proxy, TLS, rate limiting | Not part of the product; configured and checked as part of the operations setup. |
+| API authentication | Not part of the product; configured and checked as part of the operations setup. | 
 
 ## Quality Characteristics in Scope
 

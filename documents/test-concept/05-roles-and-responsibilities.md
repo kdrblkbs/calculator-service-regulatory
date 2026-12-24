@@ -25,3 +25,8 @@ the change. **Demo note:** in this demo, author and approver are the same person
 
 Developers and testers need working knowledge of Go testing (`testing`, table-driven tests, build tags) and of
 the requirement ID convention. Training is documented informally in the team onboarding checklist.
+
+## Qualification
+
+Developers and testers need working knowledge of Go testing (`testing`, table-driven tests, build tags) and of
+the requirement ID convention. Training is documented informally in the team onboarding checklist.

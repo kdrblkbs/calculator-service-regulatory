@@ -19,7 +19,7 @@ Guidance: Exit criteria are the release gate referenced by the operations concep
 
 ## Exit Criteria
 
-Status for release 1.0.0 as of 2026-09-25:
+Status for release 1.0.0 as of 2026-01-15:
 
 - [x] All automated tests passed on the release commit – CI run
       [36175126365](https://github.com/kdrblkbs/calculator-service/actions/runs/36175126365) (push to `main`, `74d2279`)

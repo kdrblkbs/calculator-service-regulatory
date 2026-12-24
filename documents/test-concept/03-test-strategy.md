@@ -56,3 +56,7 @@ All unit and integration tests are automated and run in the CI workflow `.github
 
 Coverage target: ≥ 90 % statement coverage for `internal/...` (high-risk logic). Achieved for 1.0.0: 100 %.
 The target is currently checked by reviewing the CI output; it is not enforced automatically.
+
+## Vulnerability Scan
+
+A vulnerability scan is planned for future releases, but not yet in CI. The tool used will be `govulncheck`.

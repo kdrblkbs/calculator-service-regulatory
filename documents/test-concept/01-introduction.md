@@ -20,6 +20,30 @@ release may go live (see operations concept OC-CALC-001, chapter 08 "Release App
 ## Regulatory and Normative Framework
 
 | Standard / Regulation | Relevant clauses | Addressed in chapter |
+|-----------------------|----------------------|----------------------|
+| ISO/IEC/IEEE 29119-3:2021 | Test plan | all |
+| ISO/IEC 27001:2022 | A.8.29 security testing in development and acceptance, A.8.33 test information | 03, 04 |
+| ISO/IEC 25010:2023 | quality characteristics | 02 |
+
+## Test Basis
+
+| Document | ID / Version | Location |
+|----------|--------------|----------|
+| Software requirements | REQ-001 – REQ-012 at `74d2279` | [REQUIREMENTS.md](https://github.com/kdrblkbs/calculator-service/blob/74d2279/REQUIREMENTS.md) |
+| API description | README at `74d2279` | [README.md](https://github.com/kdrblkbs/calculator-service/blob/74d2279/README.md) |
+| Operations concept | OC-CALC-001 v1.0 | [documents/operations-concept/](../operations-concept/) |
+
+## Terms and Abbreviations
+
+| Term | Definition |
+|------|------------|
+| SUT | System under test – calculator-service |
+| Build tag `integration` | Go build constraint; integration tests only compile and run with `-tags integration` |
+| `httptest` | Go standard library package for testing HTTP handlers in-process | 
+
+## Regulatory and Normative Framework
+
+| Standard / Regulation | Relevant clauses | Addressed in chapter |
 |-----------------------|------------------|----------------------|
 | ISO/IEC/IEEE 29119-3:2021 | Test plan | all |
 | ISO/IEC 27001:2022 | A.8.29 security testing in development and acceptance, A.8.33 test information | 03, 04 |

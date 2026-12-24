@@ -25,3 +25,5 @@ Guidance: The test concept must be approved BEFORE formal test execution starts 
 
 > **Demo note:** for this demo the test concept was written after the first test execution. In a regulated
 > setting it must be approved before formal test execution starts.
+
+| 1.1      | 2026-01-15 | kdrblkbs (updated with evidence from code) | – (no independent review) | – | Updated with evidence from code and repository contents | – | 
