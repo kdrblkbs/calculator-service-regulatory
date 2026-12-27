@@ -55,4 +55,4 @@ All unit and integration tests are automated and run in the CI workflow `.github
 (`make lint`, `make test`, `make test-integration`, `make coverage`).
 
 Coverage target: ≥ 90 % statement coverage for `internal/...` (high-risk logic). Achieved for 1.0.0: 100 %.
-The target is currently checked by reviewing the CI output; it is not enforced automatically.
+The target is currently checked by reviewing the CI output; it is not enforced automatically (see target `coverage` in the `Makefile`).
