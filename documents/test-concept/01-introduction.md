@@ -7,7 +7,7 @@ What to document:
 - Applicable regulatory and normative framework, e.g. ISO/IEC/IEEE 29119-3 (test documentation),
   IEC 62304 §5.5–5.7 (unit, integration and system testing of medical device software), ISO 13485 §7.3.6/7.3.7
   (design verification / validation), ISO/IEC 25010 (quality characteristics).
-- Test basis: which requirement specifications, risk analysis and architecture documents the tests are derived from.
+- Test basis: requirement specifications ([REQUIREMENTS.md](https://github.com/kdrblkbs/calculator-service/blob/74d2279/REQUIREMENTS.md)), API description ([README.md](https://github.com/kdrblkbs/calculator-service/blob/74d2279/README.md)), and operations concept ([documents/operations-concept/](../operations-concept/)).
 - Terms and abbreviations.
 -->
 

@@ -19,7 +19,7 @@ Each test case refers to requirement IDs in two ways:
   which appears in the `go test -v` output and in the CI log.
 
 A trace can therefore be produced with `grep -rn 'REQ-' --include='*_test.go'` or from the verbose test output.
-Generating the matrix automatically in CI is planned.
+Generating the matrix automatically in CI is planned. A traceability tool is being evaluated for future releases.
 
 ## Traceability Matrix
 
